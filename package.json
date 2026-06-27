@@ -41,6 +41,7 @@
         "@babel/preset-typescript": "^7.27.0",
         "@eslint/js": "^9.23.0",
         "@octokit/core": "^6.1.4",
+        "@playwright/test": "^1.61.1",
         "@storybook/addon-actions": "^8.6.11",
         "@storybook/addon-controls": "^8.6.11",
         "@storybook/addon-storysource": "^8.6.11",
